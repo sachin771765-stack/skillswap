@@ -1,5 +1,5 @@
 // Edit this value to set the roll number shown on the landing page.
-export const COLLEGE_ROLL_NUMBER = 'ROLL-NO-XXXXXXX'
+export const COLLEGE_ROLL_NUMBER = '2601030161'
 
 export const STARTING_CREDITS = 10
 export const MIN_COST = 1
