@@ -78,9 +78,10 @@ export function Dashboard() {
       <section className="overflow-hidden rounded-3xl border bg-card shadow-xs">
         <div className="grid gap-8 p-6 md:p-8 lg:grid-cols-[1.3fr_1fr]">
           <div className="flex flex-col gap-5">
-            <span className="w-fit rounded-full border bg-background px-3 py-1 font-mono text-xs">
-              Roll No: <span className="font-semibold text-primary">{COLLEGE_ROLL_NUMBER}</span>
-            </span>
+  <p className="flex w-fit flex-wrap items-center gap-2 rounded-lg border border-primary/30 bg-primary/10 px-4 py-2 text-sm">
+  <span className="font-medium text-muted-foreground">College Roll Number:</span>
+  <span className="font-mono text-base font-semibold tracking-wide text-primary">{COLLEGE_ROLL_NUMBER}</span>
+  </p>
             <div className="flex flex-col gap-3">
               <h1 className="text-3xl font-bold tracking-tight text-balance md:text-4xl">
                 Trade an hour of what you know for an hour of what you want to learn.
